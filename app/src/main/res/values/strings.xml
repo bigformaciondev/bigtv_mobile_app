@@ -1,0 +1,324 @@
+<resources>
+    <string name="app_name">BiGtv Box</string>
+    <!--app_title for main navigation & home title-->
+    <string name="app_title">BiGtv Box</string>
+    <string name="app_version">1.3.1</string>
+    <string name="contact_email">dpalanca@bigformacion.com</string>
+    <string name="copyright_text">Copyright 2023@ BiGFormacion, Todos los derechos reservados</string>
+
+    <string name="facebook_app_id" translatable="false">1548843298607838</string>
+    <string name="fb_login_protocol_scheme" translatable="false">fb1548843298607838</string>
+    <string name="facebook_application_id" translatable="false">1548843298607838</string>
+    //admob
+    <string name="admob_publisher_id">pub-3940256099942544</string>
+    <string name="admob_application_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    //startapp
+
+
+    <!-- App -->
+    <string name="featured_tv_channels">Canales destacados</string>
+    <string name="latest_movie">Hilo musical</string>
+    <string name="latest_tv_series">Últimas series</string>
+    <string name="more">Más</string>
+    <string name="ver_todo">Ver todo</string>
+    <string name="explorar_bigtv_a_la_carta">Explorar BiGtv a la Carta</string>
+    <string name="destacado">DESTACADO</string>
+    <string name="reciente">RECIENTE</string>
+    <string name="movie">Hilo Musical</string>
+    <string name="live_tv">Directo</string>
+    <string name="tv_series">Series</string>
+    <string name="country">BiGtv a la Carta</string>
+    <string name="genre">BiGtv en Directo</string>
+    <string name="country_short">A la Carta</string>
+    <string name="genre_short">En Directo</string>
+    <!-- Nombre de la carpeta en A la carta (all_country); En Directo puede cargar vía content_by_country_id -->
+    <string name="directo_big_orientacion_folder_name">BiG Orientación</string>
+    <string name="favorite">Favorito</string>
+    <string name="profile">Perfil</string>
+    <string name="search">Buscar</string>
+    <!-- Bottom nav labels (Home Design) -->
+    <string name="bottom_nav_inicio">INICIO</string>
+    <string name="bottom_nav_hilo_musical">HILO MUSICAL</string>
+    <string name="bottom_nav_en_directo">EN DIRECTO</string>
+    <string name="bottom_nav_a_la_carta">A LA CARTA</string>
+    <string name="bottom_nav_favorito">FAVORITO</string>
+    <string name="no_item_found">No se ha encontrado</string>
+    <string name="cast_n_crew">Cast and Crew</string>
+    <string name="signin">Iniciar sesión</string>
+    <string name="reset">Reiniciar contraseña</string>
+    <string name="register">Registrar</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="email">Correo</string>
+    <string name="password">Contraseña</string>
+    <string name="save">Guardar</string>
+    <string name="director">Director :</string>
+    <string name="comments">Comentarios</string>
+    <string name="your_comments">Tus comentarios</string>
+    <string name="add_comments">Añadir comentarios</string>
+    <string name="no_internet">Sin conexión a internet!</string>
+    <string name="fetch_error">No se ha encontrado datos</string>
+    <string name="login_first">Necesitas iniciar sesión primero</string>
+    <string name="comment_empty">Comentario no puede ser vacío</string>
+    <string name="error_toast">Algo ha ido mal, inténtalo más tarde.</string>
+    <string name="video_not_available">Video no disponible</string>
+    <string name="audio_only_playing">Reproduciendo audio</string>
+    <string name="audio_playback_error">No se pudo reproducir el audio</string>
+    <string name="vpn_detected">VPN Detectada!!</string>
+    <string name="close_vpn">Cierra la VPN y vuelve abrir la aplicación.</string>
+    <string name="track_selection_title">Cambiar pista</string>
+
+    <string-array name="nav_item_name">
+        <item>Inicio</item>
+        <item>Hilo musical</item>
+<!--        <item>Series</item>-->
+<!--        <item>Live TV</item>-->
+        <item>BiGtv en Directo</item>
+        <item>BiGtv a la Carta</item>
+        <item>Perfil</item>
+        <item>Favoritos</item>
+        <item>Descargas</item>
+        <item>Ajustes</item>
+        <item>Salir</item>
+
+    </string-array>
+
+    <string-array name="nav_item_image">
+        <item>outline_home_24</item>
+        <item>outline_movie_24</item>
+        <item>outline_local_movies_24</item>
+        <item>outline_live_tv_24</item>
+<!--        <item>outline_folder_24</item>-->
+<!--        <item>outline_outlined_flag_24</item>-->
+        <item>outline_person_24</item>
+        <item>outline_favorite_border_24</item>
+        <item>ic_file_download_black_24dp</item>
+        <item>outline_settings_24</item>
+        <item>outline_lock_24</item>
+    </string-array>
+
+
+    <string-array name="nav_item_name_2">
+        <item>Inicio</item>
+        <item>Hilo musical</item>
+<!--        <item>Series</item>-->
+<!--        <item>Live TV</item>-->
+        <item>BiGtv en Directo</item>
+        <item>BiGtv a la Carta</item>
+        <item>Login</item>
+        <item>Ajustes</item>
+    </string-array>
+
+    <string-array name="nav_item_image_2">
+        <item>outline_home_24</item>
+        <item>outline_movie_24</item>
+        <item>outline_local_movies_24</item>
+        <item>outline_live_tv_24</item>
+<!--        <item>outline_folder_24</item>-->
+<!--        <item>outline_outlined_flag_24</item>-->
+        <item>outline_lock_24</item>
+        <item>outline_settings_24</item>
+    </string-array>
+
+
+    <!-- payment related to Settings -->
+    <!--PayPal accepted currency-->
+    <string-array name="paypal_currency_list">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>BRL</item>
+        <item>GBP</item>
+        <item>CAD</item>
+        <item>CZK</item>
+        <item>DKK</item>
+        <item>EUR</item>
+        <item>HKD</item>
+        <item>HUF</item>
+        <item>ILS</item>
+        <item>JPY</item>
+        <item>MXN</item>
+        <item>TWD</item>
+        <item>NZD</item>
+        <item>NOK</item>
+        <item>PHP</item>
+        <item>PLN</item>
+        <item>RUB</item>
+        <item>SGD</item>
+        <item>SEK</item>
+        <item>CHF</item>
+        <item>THB</item>
+    </string-array>
+
+
+    <!--search range-->
+    <string name="year_range_start">1900</string>
+    <string name="year_range_end">2021</string>
+
+    <!-- Example General settings -->
+
+    <!-- Example settings for Data & Sync -->
+
+    <!-- Example settings for Notifications -->
+
+    <string name="title_activity_item_show">ItemShowActivity</string>
+    <string name="title_activity_details">DetailsActivity</string>
+    <string name="title_activity_reply">ReplyActivity</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="program_guide">Guía del programa</string>
+    <string name="live">BiGtv en Directo</string>
+    <string name="watching_on">Viendo en directo</string>
+    <string name="all_tv_channel">Todos los canales de televisión</string>
+    <string name="you_may_also_like">Puede que te interese</string>
+    <string name="dark_mode">Modo oscuro</string>
+    <string name="drawer_header_title">BiGtv</string>
+    <string name="drawer_header_subtitle">Premium Streaming</string>
+    <string name="drawer_dark_mode_subtitle">Ahorra batería</string>
+    <string name="drawer_section_explorar">EXPLORAR</string>
+    <string name="drawer_section_mi_cuenta">MI CUENTA</string>
+    <string name="drawer_settings">Ajustes</string>
+    <string name="drawer_logout">Salir</string>
+    <string name="drawer_legal">Términos y Privacidad</string>
+    <string name="tv_channels">Canales televisión</string>
+    <string name="watching_catch_up_tv">Ver la televisión en diferido</string>
+    <string name="deactive_account_text">Si no desea utilizar esta cuenta, puede desactivarla fácilmente.</string>
+    <string name="reason_to_deactivate_account">Razón para desactivar la cuenta</string>
+    <string name="enter_password">Introduce contraseña</string>
+
+    <string name="deactivate_account">Desactivar Cuenta</string>
+    <string name="explore_by_genre">Explorar BiGtv en Directo</string>
+    <string name="explore_by_country">Explorar BiGtv a la Carta</string>
+    <string name="explore_last_programs">Explora los últimos programas</string>
+    <string name="share_body">Me gustaría compartir este televisor &amp; Vídeo App.  Aquí se puede descargar desde playstore :\n    https://play.google.com/store/apps/details?id=com.bigtv.androidtv</string>
+    <string name="term_of_services">Términos de servicios</string>
+    <string name="accept">Aceptar</string>
+    <string name="decline">Rechazar</string>
+    <string name="account_deactivate_info"><![CDATA[Tu cuenta será desactivada y sólo el administrador podrá activarla de nuevo.]]></string>
+    <string name="regular_program">Programa regular</string>
+    <string name="international">Internacional</string>
+    <string name="server">Server</string>
+    <string name="_1080p">1080P</string>
+    <string name="dummy_name">Jhon Doe</string>
+    <string name="others_small">Otros</string>
+    <string name="no_data_found">No se han encontrado videos.</string>
+    <string name="subscription_activity_title">Mi suscripción</string>
+    <string name="no_subscription_history">No se ha encontrado historial de suscripciones.</string>
+    <string name="subscription_history_title">Historial de suscripción</string>
+    <string name="badge_active">Activo</string>
+    <string name="subscription_see_plans">Ver planes</string>
+    <string name="subscription_expires_prefix">Vence: %1$s</string>
+    <string name="plan">Plan</string>
+    <string name="upgrade_membership">Actualizar afiliación</string>
+    <string name="p_date">P.Fecha</string>
+    <string name="from">Desde</string>
+    <string name="to">A</string>
+    <string name="status">Estado</string>
+    <string name="by_tapping_the_button_you_agree_to_oxxo_term_amp_condition_and_privacy_policy"><![CDATA[Al pulsar el botón, usted acepta los Términos y Condiciones y la Política de Privacidad de BiGtv.]]></string>
+
+
+    <string name="paid_content">Está intentando ver un contenido de pago. Por favor, suscríbase primero a un plan.</string>
+    <string name="subscription_required">Suscripción obligatoria</string>
+    <string name="subscribe_text">Suscríbase a</string>
+    <string name="payment_success">Éxito en el pago.</string>
+    <string name="invalid_card">Tarjeta no válida</string>
+    <string name="subscribe_error">Para suscribirte a un plan, primero debes iniciar sesión.</string>
+    <string name="something_went_text">Algo ha ido mal, inténtalo de nuevo o ponte en contacto con tu desarrollador.</string>
+    <string name="something_went_wrong">Algo ha salido mal.</string>
+    <string name="go_back">Volver atrás</string>
+    <string name="watch_now">Ver ahora</string>
+    <string name="download">Descargar</string>
+    <string name="select_server">Seleccionar servidor</string>
+    <string name="home">Inicio</string>
+    <string name="all_kids_videos">Todos los videos para niños</string>
+    <string name="all_tv_series">Todas las series de televisión</string>
+    <string name="unlimited_movies">Videos ilimitados</string>
+    <string name="please_select_your_payment_method">Seleccione su forma de pago</string>
+    <string name="download_appear_text">Su elemento de descarga aparecerá aquí. Elemento de descarga no encontrado.</string>
+    <string name="send">Enviar</string>
+    <string name="close">Cerrar</string>
+    <string name="searcHError_message">El título y tipo no puede estar vacío</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+
+    <string name="instruction_3">3. Then click on "Connect To TV."</string>
+
+    <!-- dialog instruction -->
+    <string name="dialog_instruction_1">1. Ve a tu </string>
+    <string name="dialog_instruction_2"> aplicación en tu móvil. </string>
+    <string name="dialog_instruction_3">2. Compra un plan </string>
+    <string name="continue_browsing">Continúa buscando</string>
+    <string name="type_keyword">Escribe una palabra clave</string>
+    <string name="type">Tipo</string>
+    <string name="year_range">Rango Año</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ccl_cancel">Cancelar</string>
+    <string name="ccl_ok">OK</string>
+    <string name="tv_category">TV categoría</string>
+    <string name="sign_up">Registrate</string>
+    <string name="login">Login</string>
+    <string name="all_countries">Todos los programas</string>
+    <string name="all_categories">Todas las categorías</string>
+    <string name="external_download">Descarga externa</string>
+    <string name="inApp_download">Descarga desde la aplicación</string>
+    <string name="all_genres">Todos los vídeos</string>
+    <string name="download_not_permitted">Debes tener una suscripción para poder descargar el video</string>
+    <string name="phone_number">Número de teléfono</string>
+    <string name="gender">Vídeos</string>
+    <string name="male">Hombre</string>
+    <string name="user_name_">Nombre de usuario:</string>
+    <string name="active_plan_">Plan activo:</string>
+    <string name="email_">Correo electrónico:</string>
+    <string name="expire_date_">Fecha de expiración:</string>
+    <string name="active_subscription">Suscripción activa</string>
+    <string name="no_download_server_found">No se ha encontrado el enlace de descarga</string>
+    <string name="no_video_found">No se ha encontrado el video</string>
+    <string name="failed_to_communicate">Fallo en la comunicación al servidor. \nPorfavor comprueba tu configuración API</string>
+    <string name="please_login_first_to_see_favorite_list">Porfavor, inicia sesión para ver tu lista de favoritos</string>
+    <string name="episode">Episodio</string>
+    <string name="continue_watching">Contiúa viendo</string>
+    <string name="continuar">Continuar</string>
+    <string name="trailer">Trailer</string>
+    <string name="popular_stars">Estrellas populares</string>
+    <string name="report_intro">Describa su problema para que podamos solucionarlo lo antes posible. Nota: Esta función solía informar sobre el video actual, no para solicitar nuevos subtítulos/audio en otros idiomas.</string>
+    <string name="broken">Roto</string>
+    <string name="wrong_movie">Video Errone</string>
+    <string name="not_synced">No sincronizado</string>
+    <string name="audio">Audio</string>
+    <string name="wrong_subtitle">Subtítulo erroneo</string>
+    <string name="missing_subtitle">Subtítulo no encontrado</string>
+    <string name="your_name">Tu nombre</string>
+    <string name="message">Mensaje</string>
+    <string name="movie_name">Nombre del video</string>
+    <string name="request">Petición</string>
+    <string name="already_have_an_account">¿Ya tienes una cuenta?</string>
+    <string name="download_started_on_notification_bar">Descarga comenzada.</string>
+    <string name="clear">Limpiar</string>
+    <string name="enjoy_ad_free_features">Disfruta de funciones sin publicidad</string>
+    <string name="unlimited_download">Descargas ilimitadas</string>
+    <string name="enjoy_premium_content">Disfruta del contenido premiun</string>
+    <string name="block_unwanted_ads">Bloquea anuncions no desados</string>
+    <string name="watch_video_ads">Ver anuncios del video</string>
+    <string name="ad_is_loading">El anuncio está cargando...</string>
+    <string name="ad_loaded_successfully">Anuncio cargado correctamente</string>
+    <string name="failed_to_load_ad">Ha fallado la carga del anuncio.</string>
+
+    <!-- Profile screen -->
+    <string name="profile_gender_hint">Género</string>
+    <string name="female">Mujer</string>
+    <string name="profile_new_password_optional">Nueva contraseña (opcional)</string>
+    <string name="profile_current_password">Contraseña actual</string>
+    <string name="profile_set_password">Establecer contraseña</string>
+    <string name="profile_please_wait">Por favor espera…</string>
+    <string name="profile_error_email_required">Introduce un correo válido.</string>
+    <string name="profile_error_name_required">Introduce tu nombre.</string>
+    <string name="profile_error_current_password_required">La contraseña actual no puede estar vacía.</string>
+    <string name="profile_select_gender_title">Seleccionar género</string>
+    <string name="profile_section_personal">Datos personales</string>
+    <string name="profile_section_security">Seguridad</string>
+    <string name="profile_password_mismatch">Las contraseñas no coinciden.</string>
+    <string name="profile_password_set_success">Contraseña establecida correctamente.</string>
+    <string name="profile_set_password_dialog_title">Establece una contraseña</string>
+    <string name="profile_confirm_password">Confirmar contraseña</string>
+    <string name="profile_set_password_action">Establecer</string>
+    <string name="profile_error_reason_required">Indica el motivo de desactivación.</string>
+    <string name="profile_edit_photo">Cambiar foto de perfil</string>
+
+</resources>

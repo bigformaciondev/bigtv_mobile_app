@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProfileActivity">
+
+    <LinearLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/bottom_nav_divider"
+        android:background="?android:attr/colorBackground"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:elevation="0dp"
+            app:popupTheme="@style/AppTheme.PopupOverlay" />
+
+        <FrameLayout
+            android:id="@+id/profile_body_container"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="?android:attr/colorBackground">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <ProgressBar
+                    android:id="@+id/progress_bar"
+                    style="?android:attr/progressBarStyleLarge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_margin="@dimen/spacing_xlarge"
+                    android:visibility="gone" />
+
+                <androidx.core.widget.NestedScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fillViewport="true">
+
+                    <LinearLayout
+                        android:id="@+id/profile_scroll_root"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:orientation="vertical"
+                        android:paddingStart="@dimen/profile_content_padding_h"
+                        android:paddingEnd="@dimen/profile_content_padding_h"
+                        android:paddingTop="@dimen/spacing_middle"
+                        android:paddingBottom="@dimen/spacing_large">
+
+                        <TextView
+                            android:id="@+id/profile_section_personal_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingTop="@dimen/spacing_middle"
+                            android:paddingBottom="@dimen/spacing_middle"
+                            android:text="@string/profile_section_personal"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/section_title_size"
+                            android:textStyle="bold" />
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:id="@+id/profile_personal_card"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_middle"
+                            android:layout_marginBottom="@dimen/section_spacing"
+                            app:cardCornerRadius="@dimen/card_radius_premium"
+                            app:cardElevation="0dp"
+                            app:strokeWidth="0dp">
+
+                            <FrameLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:padding="@dimen/spacing_large">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:id="@+id/profile_label_name"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginBottom="4dp"
+                                        android:text="@string/full_name"
+                                        android:textAlignment="viewStart"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_label_size" />
+
+                                    <TextView
+                                        android:id="@+id/tv_profile_name"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_value_size"
+                                        tools:text="Nombre" />
+
+                                    <TextView
+                                        android:id="@+id/profile_label_email"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="12dp"
+                                        android:layout_marginBottom="4dp"
+                                        android:text="@string/email"
+                                        android:textAlignment="viewStart"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_label_size" />
+
+                                    <TextView
+                                        android:id="@+id/tv_profile_email"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_value_size"
+                                        tools:text="correo@ejemplo.com" />
+
+                                    <TextView
+                                        android:id="@+id/profile_label_phone"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="12dp"
+                                        android:layout_marginBottom="4dp"
+                                        android:text="@string/phone_number"
+                                        android:textAlignment="viewStart"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_label_size" />
+
+                                    <TextView
+                                        android:id="@+id/tv_profile_phone"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_value_size"
+                                        tools:text="+34 600 000 000" />
+
+                                    <TextView
+                                        android:id="@+id/profile_label_gender"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="12dp"
+                                        android:layout_marginBottom="4dp"
+                                        android:text="@string/profile_gender_hint"
+                                        android:textAlignment="viewStart"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_label_size" />
+
+                                    <TextView
+                                        android:id="@+id/tv_profile_gender"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="@color/black"
+                                        android:textSize="@dimen/card_value_size"
+                                        tools:text="Masculino" />
+                                </LinearLayout>
+                            </FrameLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <com.facebook.shimmer.ShimmerFrameLayout
+                            android:id="@+id/shimmer_view_container"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/section_spacing"
+                            android:visibility="gone"
+                            tools:visibility="visible">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:paddingTop="@dimen/spacing_middle">
+
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="24dp"
+                                    android:background="@color/shimmer_block_on_dark_bg" />
+
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="140dp"
+                                    android:layout_marginTop="@dimen/spacing_middle"
+                                    android:background="@color/shimmer_block_on_dark_bg" />
+                            </LinearLayout>
+                        </com.facebook.shimmer.ShimmerFrameLayout>
+
+                        <LinearLayout
+                            android:id="@+id/profile_subscription_content"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:visibility="visible">
+
+                            <TextView
+                                android:id="@+id/active_layout_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:paddingTop="@dimen/spacing_middle"
+                                android:paddingBottom="@dimen/spacing_middle"
+                                android:text="@string/active_subscription"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/section_title_size"
+                                android:textStyle="bold" />
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/active_plan_card_view"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/spacing_middle"
+                                android:layout_marginBottom="@dimen/section_spacing"
+                                android:visibility="gone"
+                                app:cardCornerRadius="@dimen/card_radius_premium"
+                                app:cardElevation="0dp"
+                                app:strokeWidth="0dp"
+                                tools:visibility="visible">
+
+                                <FrameLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:padding="@dimen/spacing_large">
+
+                                    <TextView
+                                        android:id="@+id/active_badge"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="top|end"
+                                        android:background="@drawable/bg_badge_active"
+                                        android:paddingStart="12dp"
+                                        android:paddingEnd="12dp"
+                                        android:paddingTop="4dp"
+                                        android:paddingBottom="4dp"
+                                        android:text="@string/badge_active"
+                                        android:textColor="@color/white"
+                                        android:textSize="12sp"
+                                        android:textStyle="bold" />
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:id="@+id/active_active_plan"
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:textColor="@color/black"
+                                            android:textSize="18sp"
+                                            android:textStyle="bold"
+                                            tools:text="Plan" />
+
+                                        <LinearLayout
+                                            android:layout_width="wrap_content"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginTop="4dp"
+                                            android:gravity="center_vertical"
+                                            android:orientation="horizontal">
+
+                                            <ImageView
+                                                android:layout_width="16dp"
+                                                android:layout_height="16dp"
+                                                android:layout_marginEnd="6dp"
+                                                android:contentDescription="@null"
+                                                android:src="@drawable/ic_calendar_event_24dp"
+                                                app:tint="@color/black" />
+
+                                            <TextView
+                                                android:id="@+id/active_expire_date"
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:textColor="@color/black"
+                                                android:textSize="@dimen/card_value_size"
+                                                tools:text="Vence: 12-03-2027" />
+                                        </LinearLayout>
+
+                                        <View
+                                            android:layout_width="match_parent"
+                                            android:layout_height="1dp"
+                                            android:layout_marginTop="12dp"
+                                            android:layout_marginBottom="12dp"
+                                            android:background="?android:attr/listDivider" />
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:baselineAligned="false"
+                                            android:orientation="horizontal">
+
+                                            <LinearLayout
+                                                android:layout_width="0dp"
+                                                android:layout_height="wrap_content"
+                                                android:layout_weight="1"
+                                                android:orientation="vertical">
+
+                                                <TextView
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_gravity="start"
+                                                    android:layout_marginBottom="4dp"
+                                                    android:text="@string/user_name_"
+                                                    android:textColor="@color/black"
+                                                    android:textSize="@dimen/card_label_size" />
+
+                                                <TextView
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_gravity="start"
+                                                    android:text="@string/email_"
+                                                    android:textColor="@color/black"
+                                                    android:textSize="@dimen/card_label_size" />
+                                            </LinearLayout>
+
+                                            <LinearLayout
+                                                android:layout_width="0dp"
+                                                android:layout_height="wrap_content"
+                                                android:layout_weight="1"
+                                                android:orientation="vertical">
+
+                                                <TextView
+                                                    android:id="@+id/active_user_name"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:layout_marginBottom="4dp"
+                                                    android:textColor="@color/black"
+                                                    android:textSize="@dimen/card_value_size"
+                                                    tools:text="User" />
+
+                                                <TextView
+                                                    android:id="@+id/active_email"
+                                                    android:layout_width="wrap_content"
+                                                    android:layout_height="wrap_content"
+                                                    android:singleLine="true"
+                                                    android:textColor="@color/black"
+                                                    android:textSize="@dimen/card_value_size"
+                                                    tools:text="mail@mail.com" />
+                                            </LinearLayout>
+                                        </LinearLayout>
+                                    </LinearLayout>
+                                </FrameLayout>
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:id="@+id/history_layout_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/section_spacing"
+                                android:paddingTop="@dimen/spacing_middle"
+                                android:paddingBottom="@dimen/spacing_middle"
+                                android:text="@string/subscription_history_title"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/section_title_size"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:id="@+id/no_history_container"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/section_spacing"
+                                android:gravity="center"
+                                android:orientation="vertical"
+                                android:padding="48dp"
+                                android:visibility="gone">
+
+                                <ImageView
+                                    android:layout_width="72dp"
+                                    android:layout_height="72dp"
+                                    android:contentDescription="@null"
+                                    android:src="@drawable/ic_subscriptions_black_24dp"
+                                    app:tint="@color/black" />
+
+                                <TextView
+                                    android:id="@+id/no_history_tv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="@dimen/spacing_middle"
+                                    android:gravity="center"
+                                    android:text="@string/no_subscription_history"
+                                    android:textColor="@color/black"
+                                    android:textSize="16sp" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/sub_history_layout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:paddingTop="@dimen/spacing_middle"
+                                android:visibility="gone">
+
+                                <androidx.recyclerview.widget.RecyclerView
+                                    android:id="@+id/inactive_sub_rv"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:nestedScrollingEnabled="false"
+                                    tools:listitem="@layout/subscription_layout" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.core.widget.NestedScrollView>
+            </RelativeLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <View
+        android:id="@+id/bottom_nav_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_above="@+id/bottom_nav_host"
+        android:background="@color/divider_light" />
+
+    <FrameLayout
+        android:id="@+id/bottom_nav_host"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true">
+
+        <com.volcaniccoder.bottomify.BottomifyNavigationView
+            android:id="@+id/bottomify_nav"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:active_color="@color/bottomifyActiveColorDark"
+            app:animation_duration="300"
+            app:item_padding="2dp"
+            app:item_text_size="10sp"
+            app:menu="@menu/menu_bottom_navigation"
+            app:passive_color="@color/bottomifyPassiveColorDark"
+            app:pressed_color="@color/bottomifyPressedColorDark"
+            app:scale_percent="5" />
+
+        <com.volcaniccoder.bottomify.BottomifyNavigationView
+            android:id="@+id/bottomify_nav_light"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:active_color="@color/bottomifyActiveColorLight"
+            app:animation_duration="300"
+            app:item_padding="2dp"
+            app:item_text_size="10sp"
+            app:menu="@menu/menu_bottom_navigation"
+            app:passive_color="@color/bottomifyPassiveColorLight"
+            app:pressed_color="@color/bottomifyPressedColorLight"
+            app:scale_percent="5" />
+    </FrameLayout>
+
+</RelativeLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:title="@string/bottom_nav_inicio"
+        android:icon="@drawable/icon_home"/>
+    <item
+        android:title="@string/bottom_nav_hilo_musical"
+        android:icon="@drawable/icon_movie"/>
+    <item
+        android:title="@string/bottom_nav_en_directo"
+        android:icon="@drawable/icon_tv"/>
+    <item
+        android:title="@string/bottom_nav_a_la_carta"
+        android:icon="@drawable/icon_tv_series"/>
+    <item
+        android:title="@string/bottom_nav_favorito"
+        android:icon="@drawable/icon_favorite"/>
+
+</menu>

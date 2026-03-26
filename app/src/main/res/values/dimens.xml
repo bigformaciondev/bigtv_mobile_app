@@ -1,0 +1,52 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+
+    <!--genaral spacing-->
+    <dimen name="spacing_small">2dp</dimen>
+    <dimen name="spacing_medium">5dp</dimen>
+    <dimen name="spacing_middle">10dp</dimen>
+    <dimen name="spacing_large">15dp</dimen>
+    <dimen name="spacing_smlarge">18dp</dimen>
+    <dimen name="spacing_mlarge">10dp</dimen>
+    <dimen name="spacing_xlarge">35dp</dimen>
+    <dimen name="spacing_xxlarge">50dp</dimen>
+    <dimen name="spacing_content_below_toolbar">8dp</dimen>
+
+    <dimen name="default_text_size">16sp</dimen>
+
+    <!-- Menu Design drawer -->
+    <dimen name="drawer_width">320dp</dimen>
+
+    <!-- Subscription page: mismo margen lateral en tema claro y oscuro -->
+    <dimen name="subscription_content_padding_horizontal">20dp</dimen>
+
+    <!-- Subscription page card -->
+    <dimen name="card_corner_radius_subscription">12dp</dimen>
+
+    <!-- Subscription premium (Apple/Netflix style) -->
+    <dimen name="card_radius_premium">16dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+    <dimen name="card_label_size">13sp</dimen>
+    <dimen name="card_value_size">15sp</dimen>
+    <dimen name="section_title_size">20sp</dimen>
+
+    <!-- Profile screen (minimal / Apple-style spacing) -->
+    <dimen name="profile_section_spacing">24dp</dimen>
+    <dimen name="profile_avatar_size">120dp</dimen>
+    <dimen name="profile_button_corner_radius">12dp</dimen>
+    <dimen name="profile_button_min_height">48dp</dimen>
+
+    <!-- Perfil Design — contenido editorial -->
+    <dimen name="profile_content_padding_h">24dp</dimen>
+    <dimen name="profile_avatar_editorial">96dp</dimen>
+    <dimen name="profile_avatar_ring_inset">4dp</dimen>
+    <dimen name="profile_avatar_margin_bottom">32dp</dimen>
+    <dimen name="profile_field_corner">12dp</dimen>
+    <dimen name="profile_field_gap">24dp</dimen>
+    <dimen name="profile_block_gap_large">32dp</dimen>
+    <dimen name="profile_label_top_margin">8dp</dimen>
+    <dimen name="profile_primary_button_min_height">64dp</dimen>
+    <dimen name="profile_field_label_text">10sp</dimen>
+    <dimen name="profile_edit_fab_size">36dp</dimen>
+
+</resources>

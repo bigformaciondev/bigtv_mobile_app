@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#d1dce0",
+              "on-error-container": "#752121",
+              "background": "#f8f9fa",
+              "tertiary-fixed-dim": "#e0e6eb",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#dde3e9",
+              "surface-container-highest": "#dbe4e7",
+              "error-dim": "#4e0309",
+              "on-primary": "#f4f8ff",
+              "on-secondary-fixed-variant": "#555c61",
+              "primary-dim": "#425467",
+              "on-secondary-container": "#4c5357",
+              "primary-fixed-dim": "#c3d6ed",
+              "secondary-dim": "#4d5459",
+              "error": "#9f403d",
+              "secondary": "#596065",
+              "on-tertiary-container": "#565d61",
+              "surface": "#f8f9fa",
+              "primary-fixed": "#d1e4fb",
+              "on-primary-container": "#415366",
+              "outline-variant": "#abb3b7",
+              "on-surface": "#2b3437",
+              "on-secondary": "#f4faff",
+              "inverse-primary": "#ccdff6",
+              "on-primary-fixed": "#2f4153",
+              "tertiary-fixed": "#eff4fa",
+              "on-tertiary-fixed": "#444a4f",
+              "on-tertiary": "#f4faff",
+              "surface-container-low": "#f1f4f6",
+              "error-container": "#fe8983",
+              "on-background": "#2b3437",
+              "outline": "#737c7f",
+              "tertiary": "#5a6064",
+              "on-primary-fixed-variant": "#4b5d70",
+              "primary-container": "#d1e4fb",
+              "surface-tint": "#4e6073",
+              "on-surface-variant": "#586064",
+              "surface-container-high": "#e3e9ec",
+              "inverse-on-surface": "#9b9d9e",
+              "on-error": "#fff7f6",
+              "on-tertiary-fixed-variant": "#61676b",
+              "surface-container": "#eaeff1",
+              "inverse-surface": "#0c0f10",
+              "surface-variant": "#dbe4e7",
+              "primary": "#4e6073",
+              "on-secondary-fixed": "#394045",
+              "secondary-fixed-dim": "#ced5db",
+              "tertiary-container": "#eff4fa",
+              "surface-bright": "#f8f9fa",
+              "secondary-container": "#dde3e9",
+              "tertiary-dim": "#4e5458"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .bg-editorial-gradient {
+            background: linear-gradient(135deg, #4e6073 0%, #425467 100%);
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex items-center justify-between px-6 h-16 w-full max-screen-xl mx-auto">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back</span>
+</button>
+<h1 class="font-manrope font-bold text-lg tracking-tight text-slate-900 dark:text-slate-50">Perfil</h1>
+<div class="w-10"></div> <!-- Spacer for symmetry -->
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-start mb-12">
+<div class="relative group">
+<div class="w-24 h-24 rounded-full overflow-hidden bg-surface-container-high ring-4 ring-surface-container-low">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a professional man in a clean white background with soft natural lighting and a neutral expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByN9vqn2P-WtU2-siKM8q9oGMnqOQIgVK4rR-Huq35HpNWUQZwAeC9rNS3xXbvybwvQ1hHT40WX6hXw4VPhEB2mwJmVA4ECLUyNQXbAtrgJXxBoxM2MIoEm2XEhoUKYIhgxKn19_ks1gxfUGn6os2I6PsKk44d6OWTPii5NUsScdnxphcoIHJPHfafu7Q7hUSKxobq6SiJDdflrInBazYTnamBoybScZMhNv8EDzrBw-Wz3VXOYhFvFpLQaos4_R4Dn1r6OXa71xs"/>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-on-primary p-2 rounded-full shadow-lg border-2 border-background active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+<div class="mt-6">
+<h2 class="font-headline font-extrabold text-3xl text-on-surface tracking-tight">TESTBIGTVANDROID</h2>
+<p class="font-label text-on-surface-variant text-sm mt-1">testbigtvandroid@bigtv.gal</p>
+</div>
+</section>
+<!-- Form Section -->
+<form class="space-y-8">
+<div class="space-y-6">
+<!-- Group 1: Identity -->
+<div class="grid grid-cols-1 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Nombre completo</label>
+<input class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium" type="text" value="TESTBIGTVANDROID"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Correo electrónico</label>
+<input class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium" type="email" value="testbigtvandroid@bigtv.gal"/>
+</div>
+</div>
+<!-- Group 2: Personal Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Número de teléfono</label>
+<input class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium placeholder:text-outline-variant" placeholder="Número de teléfono" type="tel"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Género</label>
+<div class="relative">
+<select class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium appearance-none">
+<option selected="">Hombre</option>
+<option>Mujer</option>
+<option>No binario</option>
+<option>Prefiero no decirlo</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">keyboard_arrow_down</span>
+</div>
+</div>
+</div>
+<!-- Group 3: Security -->
+<div class="pt-4 grid grid-cols-1 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Nueva contraseña (opcional)</label>
+<input class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium placeholder:text-outline-variant" placeholder="••••••••" type="password"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[10px] font-bold uppercase tracking-widest text-outline pl-1">Contraseña actual</label>
+<input class="w-full h-14 px-5 rounded-xl border-none bg-surface-container-low focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/10 transition-all outline-none text-on-surface font-medium placeholder:text-outline-variant" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="pt-8 flex flex-col gap-6">
+<button class="w-full h-16 rounded-full bg-editorial-gradient text-on-primary font-manrope font-bold text-base tracking-wide shadow-lg shadow-primary/20 active:scale-[0.98] transition-all" type="button">
+                    GUARDAR
+                </button>
+<div class="flex justify-center">
+<button class="text-error font-semibold text-sm hover:opacity-80 transition-opacity flex items-center gap-2 px-6 py-2" type="button">
+<span class="material-symbols-outlined text-[18px]">no_accounts</span>
+                        Desactivar cuenta
+                    </button>
+</div>
+</div>
+</form>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-3xl bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_-4px_24px_rgba(43,52,55,0.05)]">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="library_music">library_music</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest mt-1">Hilo Musical</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="sensors">sensors</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest mt-1">En Directo</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings_input_antenna">settings_input_antenna</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest mt-1">A La Carta</span>
+</a>
+<!-- Active State: Profile is implied from "Favorito" mapping or current context -->
+<a class="flex flex-col items-center justify-center text-slate-900 dark:text-slate-50 font-bold bg-slate-100 dark:bg-slate-800 rounded-xl px-3 py-1 active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-inter text-[10px] font-bold uppercase tracking-widest mt-1">Favorito</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="colorPrimary">#424242</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#FFFFFF</color>
+
+    <!--color for TextInputLayout outline color-->
+    <color name="mtrl_textinput_default_box_stroke_color" tools:override="true">@color/colorPrimary</color>
+
+    <!-- Suscripción: fondo de card en tema claro (contraste sobre blanco) -->
+    <!-- Gris muy suave sobre blanco (#FFF); contraste ligero -->
+    <color name="subscription_card_surface_light">#FAFAFA</color>
+
+    <!-- Divider colors for light/dark mode -->
+    <color name="divider_light">#1A000000</color>
+    <color name="divider_dark">#1AFFFFFF</color>
+
+    <!-- Shimmer placeholder colors (light mode defaults; dark mode set in code) -->
+    <color name="shimmer_block_primary">#FFFFFF</color>
+    <color name="shimmer_block_secondary">#CCCCCC</color>
+    <!-- Visible sobre black_window (#111) mientras carga Suscripción -->
+    <color name="shimmer_block_on_dark_bg">#4A4A4A</color>
+
+    <!--for tv-->
+
+
+    <color name="paypalColor">#ffc43a</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="default_text">#8B8B8B</color>
+    <color name="black">#000000</color>
+    <color name="black_window">#111111</color>
+    <color name="black_window_light">#131313</color>
+    <!-- Drawer en dark mode: mismo tono que la app pero más clarito para distinguirse -->
+    <color name="drawer_bg_dark">#1a1a1a</color>
+    <!-- Card modo oscuro en drawer: mismo que el menú pero más clarito -->
+    <color name="drawer_dark_mode_card_bg_dark">#1e1e1e</color>
+    <color name="nav_bg">#424242</color>
+    <color name="nav_head_bg">#202020</color>
+
+    <color name="dark">#424242</color>
+    <color name="black_1_transarent">#ED111111</color>
+    <color name="black_transparent">#2D000000</color>
+    <color name="grey_transparent">#417C7C7C</color>
+    <color name="grey_transparent2">#E97C7C7C</color>
+
+
+    <color name="overlay_dark_10">#1A000000</color>
+    <color name="overlay_dark_20">#33000000</color>
+    <color name="overlay_dark_30">#4D000000</color>
+    <color name="overlay_dark_40">#66000000</color>
+    <color name="overlay_dark_90">#E6000000</color>
+
+    <color name="grey_5">#f2f2f2</color>
+    <color name="grey_20">#cccccc</color>
+    <color name="grey_40">#999999</color>
+    <color name="grey_60">#666666</color>
+    <color name="grey_90">#263238</color>
+
+
+    <!--Material color list from https://material.io/guidelines/style/color.html-->
+
+
+    <color name="red_600">#E53935</color>
+
+    <color name="green_500">#4CAF50</color>
+
+    <color name="blue_grey_300">#90A4AE</color>
+
+
+    <color name="red_400">#EF5350</color>
+    <color name="indigo_400">#5C6BC0</color>
+    <color name="light_green_400">#9CCC65</color>
+    <color name="blue_400">#42A5F5</color>
+    <color name="orange_400">#FFA726</color>
+    <color name="blue_grey_400">#78909C</color>
+
+    <color name="grey_400">#BDBDBD</color>
+    <color name="light_theme_color">#FFFFFF</color>
+
+    <!-- BiGtv design accent (chip, Ver todo, bottom nav active) -->
+    <color name="bigtv_accent_blue">#2196F5</color>
+    <!-- Drawer: pill background for selected item -->
+    <color name="drawer_pill_bg">#1a0d59f2</color>
+
+    <!-- Menu Design (Menu Design/code.html) -->
+    <color name="menu_design_primary">#0d59f2</color>
+    <color name="menu_design_bg_light">#f5f6f8</color>
+    <color name="menu_design_bg_dark">#101622</color>
+    <color name="menu_design_section_text">#94a3b8</color>
+    <color name="menu_design_item_selected_bg">#1a0d59f2</color>
+    <color name="menu_design_slate_50">#f8fafc</color>
+    <color name="menu_design_slate_800_50">#801e293b</color>
+    <color name="menu_design_border_light">#e2e8f0</color>
+
+    <!-- bottom navigation for dark mood -->
+    <color name="bottomifyActiveColorDark">#F9FAFE</color>
+    <color name="bottomifyPassiveColorDark">#AFB0B4</color>
+    <color name="bottomifyPressedColorDark">#2E2F33</color>
+
+    <!-- bottom navigation for light mood (BiGtv design: blue active) -->
+    <color name="bottomifyActiveColorLight">#2196F5</color>
+    <color name="bottomifyPassiveColorLight">#585858</color>
+    <color name="bottomifyPressedColorLight">#2E2F33</color>
+
+    <!-- Drawer item seleccionado: mismo estilo que bottom nav activo -->
+    <color name="drawer_item_selected_bg_light">#1A2196F5</color>
+    <color name="drawer_item_selected_bg_dark">#1AF9FAFE</color>
+
+    <!-- Perfil Design (editorial) — contenido scroll; tokens desde Perfil Design/code.html -->
+    <color name="profile_background">#f8f9fa</color>
+    <color name="profile_background_dark">#121416</color>
+    <color name="profile_surface_container_low">#f1f4f6</color>
+    <!-- Mismo tono que cards Suscripción (AppThemeDark colorSurface / drawer_dark_mode_card_bg_dark) -->
+    <color name="profile_surface_container_low_dark">@color/drawer_dark_mode_card_bg_dark</color>
+    <color name="profile_surface_container_high">#e3e9ec</color>
+    <color name="profile_surface_container_high_dark">#2c3439</color>
+    <color name="profile_on_surface">#2b3437</color>
+    <color name="profile_on_surface_dark">#e8eef2</color>
+    <color name="profile_on_surface_variant">#586064</color>
+    <color name="profile_on_surface_variant_dark">#9aa5aa</color>
+    <color name="profile_outline">#737c7f</color>
+    <color name="profile_outline_dark">#8a9398</color>
+    <color name="profile_primary">#4e6073</color>
+    <color name="profile_primary_dim">#425467</color>
+    <color name="profile_on_primary">#f4f8ff</color>
+    <color name="profile_error_editorial">#9f403d</color>
+    <color name="profile_box_stroke_focus">#334e6073</color>
+    <color name="profile_box_stroke_focus_dark">#4D7a8faf</color>
+
+</resources>

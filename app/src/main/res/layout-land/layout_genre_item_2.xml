@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="4dp"
+    android:id="@+id/card_view">
+
+    <RelativeLayout
+        android:id="@+id/item_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="?attr/selectableItemBackground">
+<!--        android:paddingLeft="5dp"-->
+<!--        android:paddingRight="5dp"-->
+
+        <com.google.android.material.imageview.ShapeableImageView            android:id="@+id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="180dp"
+            android:layout_gravity="top"
+            android:layout_marginBottom="2dp"
+            app:shapeAppearanceOverlay="@style/roundimageview_top"
+            />
+
+        <TextView
+            android:id="@+id/genre_name_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="@string/international"
+            android:textColor="@color/white"
+            android:layout_centerHorizontal="true"
+            android:lines="1"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:singleLine="true"
+            android:autoSizeTextType="uniform"
+            android:layout_below="@id/icon"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

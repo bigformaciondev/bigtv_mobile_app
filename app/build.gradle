@@ -1,0 +1,156 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+
+android {
+    namespace "com.bigtvbox.mobile"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.bigtvbox.mobile"
+        minSdkVersion 21
+        targetSdkVersion 34
+        versionCode 35
+        versionName "1.3.9.m"
+        multiDexEnabled true
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables.useSupportLibrary = true
+
+        externalNativeBuild {
+            cmake {
+                cppFlags ""
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    externalNativeBuild {
+        cmake {
+            path "src/main/jni/CMakeLists.txt"
+            // No fijar version: usa el CMake del Android SDK (evita NPE en getProcessBuilder)
+        }
+    }
+    ndkVersion '21.3.6528147'
+    buildFeatures {
+        buildConfig true
+    }
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation files('libs/YouTubeAndroidPlayerApi.jar')
+    implementation files('libs/unity-ads.aar')
+    implementation project(path: ':nativetemplates')
+    def media3_version = "1.3.1"
+    implementation "androidx.media3:media3-cast:$media3_version"
+    def room_version = "2.6.1"
+    def lifecycle_version = "2.7.0"
+
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    //firebase
+    //implementation platform('com.google.firebase:firebase-bom:31.1.0')
+    implementation 'com.google.firebase:firebase-analytics:21.5.0'
+    //implementation 'com.google.firebase:firebase-core'
+    implementation 'com.google.firebase:firebase-messaging:23.4.0'
+    //implementation "com.google.firebase:firebase-iid"
+    implementation 'com.google.android.gms:play-services-safetynet:18.0.1'
+    implementation 'androidx.mediarouter:mediarouter:1.4.0'
+    implementation 'com.google.android.gms:play-services-cast-framework:21.3.0'
+    //firebase auth
+    implementation 'com.firebaseui:firebase-ui-auth:8.0.2'
+    implementation 'com.google.firebase:firebase-auth:22.3.0'
+    // Required only if Facebook login support is required
+    // Find the latest Facebook SDK releases here: https://goo.gl/Ce5L94
+    implementation 'com.facebook.android:facebook-android-sdk:12.3.0'
+
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'com.google.android.flexbox:flexbox:3.0.0'
+    implementation 'androidx.vectordrawable:vectordrawable:1.1.0'
+    implementation 'androidx.browser:browser:1.4.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation "androidx.work:work-runtime:2.8.1"
+    implementation 'com.makeramen:roundedimageview:2.3.0'
+    implementation 'com.orhanobut:dialogplus:1.11@aar'
+    // shimmer layout
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+    implementation 'com.balysv:material-ripple:1.0.2'
+
+    //Room
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+    implementation "androidx.room:room-rxjava2:$room_version"
+    implementation "io.reactivex.rxjava2:rxandroid:2.1.1"
+    //Auto Download and Update(Problemas con play store)
+//    implementation 'com.github.Piashsarker:AndroidAppUpdateLibrary:1.0.3'
+    // ViewModel
+    implementation "androidx.lifecycle:lifecycle-viewmodel:$lifecycle_version"
+    // LiveData
+    implementation "androidx.lifecycle:lifecycle-livedata:$lifecycle_version"
+
+    implementation 'com.github.JakeWharton:ViewPagerIndicator:2.4.1'
+    implementation 'com.squareup.picasso:picasso:2.71828'
+    implementation 'com.android.volley:volley:1.2.1'
+    // Glide removed - using Picasso exclusively
+    // retrofit
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.7.2'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.12.0'
+    // stripe
+    implementation 'com.stripe:stripe-android:16.0.0'
+    implementation 'com.stripe:stripe-java:5.36.0'
+    implementation 'com.daimajia.easing:library:2.0@aar'
+    implementation 'com.daimajia.androidanimations:library:2.3@aar'
+    // paypal
+    implementation 'com.paypal.sdk:paypal-android-sdk:2.16.0'
+    // razor pay
+    implementation 'com.razorpay:checkout:1.6.18'
+    // card slider
+    implementation('com.github.IslamKhSh:CardSlider:0.4') {
+        exclude group: 'com.duolingo.open', module: 'rtl-viewpager'
+    }
+    implementation 'com.github.duolingo:rtl-viewpager:2.0.0'
+    //OneSignal
+    implementation 'com.onesignal:OneSignal:4.8.6'
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+    //admob
+//    implementation 'com.google.android.gms:play-services-ads:21.3.0'
+    //Facebook audience network
+    implementation 'com.facebook.android:audience-network-sdk:6.11.0'
+    //mediation
+    implementation 'com.google.ads.mediation:facebook:6.11.0.0'
+    implementation 'com.google.ads.mediation:applovin:11.5.1.0'
+    //implementation  'com.unity3d.ads:unity-ads:4.1.0'
+    implementation 'com.google.ads.mediation:unity:4.4.0.0'
+    // media3 (replaces ExoPlayer)
+    implementation "androidx.media3:media3-exoplayer:$media3_version"
+    implementation "androidx.media3:media3-exoplayer-dash:$media3_version"
+    implementation "androidx.media3:media3-ui:$media3_version"
+    implementation "androidx.media3:media3-exoplayer-hls:$media3_version"
+    implementation "androidx.media3:media3-datasource-rtmp:$media3_version"
+    implementation 'com.github.ixiDev:GDPRChecker:v0.2'
+    implementation 'com.google.android.ads.consent:consent-library:1.0.8'
+    //bottom navigation
+    implementation 'com.github.volsahin:bottomify-navigation-view:1.0.2'
+    implementation 'com.pierfrancescosoffritti.androidyoutubeplayer:chromecast-sender:0.28'
+}

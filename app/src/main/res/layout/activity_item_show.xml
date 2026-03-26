@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    tools:ctx=".ItemMovieActivity">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottom_nav_divider">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/appBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:elevation="0dp"
+            app:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:theme="@style/AppTheme.AppBarOverlay">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="?attr/colorPrimary"
+                app:popupTheme="@style/AppTheme.PopupOverlay" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <include layout="@layout/content_item_show" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <!-- Barra de navegación igual que en Home (fragment_main_home) -->
+    <View
+        android:id="@+id/bottom_nav_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_above="@+id/bottom_nav_host"
+        android:background="#1A000000" />
+
+    <!-- Host fijo: evita layout roto cuando uno de los navs está GONE -->
+    <FrameLayout
+        android:id="@+id/bottom_nav_host"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true">
+
+        <com.volcaniccoder.bottomify.BottomifyNavigationView
+            android:id="@+id/bottomify_nav"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:active_color="@color/bottomifyActiveColorDark"
+            app:animation_duration="300"
+            app:item_padding="2dp"
+            app:item_text_size="10sp"
+            app:menu="@menu/menu_bottom_navigation"
+            app:passive_color="@color/bottomifyPassiveColorDark"
+            app:pressed_color="@color/bottomifyPressedColorDark"
+            app:scale_percent="5" />
+
+        <com.volcaniccoder.bottomify.BottomifyNavigationView
+            android:id="@+id/bottomify_nav_light"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:active_color="@color/bottomifyActiveColorLight"
+            app:animation_duration="300"
+            app:item_padding="2dp"
+            app:item_text_size="10sp"
+            app:menu="@menu/menu_bottom_navigation"
+            app:passive_color="@color/bottomifyPassiveColorLight"
+            app:pressed_color="@color/bottomifyPressedColorLight"
+            app:scale_percent="5" />
+    </FrameLayout>
+
+</RelativeLayout>

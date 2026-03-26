@@ -1,0 +1,91 @@
+---
+description: BiGtv Box (OXOO) - Convenciones Android, arquitectura y patrones del proyecto
+alwaysApply: true
+---
+
+# BiGtv Box — OXOO Android
+
+App de streaming: películas, series, TV en directo, suscripción. Fork OXOO con soporte BiGtv.
+
+## Stack
+
+- **Lenguaje**: Java 8 (`sourceCompatibility`/`targetCompatibility` 1.8)
+- **Target**: minSdk 21, targetSdk 34, compileSdk 34
+- **Red**: Retrofit 2, Gson, OkHttp (Basic Auth + header `API-KEY`), base `AppConfig.API_SERVER_URL + "/v130/"`
+- **Imágenes**: Picasso (no Glide)
+- **Reproductor**: Media3 ExoPlayer (HLS, DASH, RTMP)
+- **Persistencia**: Room 2.6, Repository + ViewModel + LiveData
+- **UI**: Material Design, RecyclerView, Shimmer (loading), Chromecast
+- **Auth**: Firebase (Auth, Analytics, Messaging), Facebook, Google
+- **Pagos**: Stripe, PayPal, RazorPay
+- **Idioma UI**: Español (strings en `res/values/strings.xml`)
+
+## Estructura de paquetes
+
+```
+com.code.files
+├── adapters/          # RecyclerView adapters (OnVideoClickListener, ViewHolder)
+├── database/          # Room DAOs, Database, Repository, ViewModel
+├── fragments/         # HomeFragment, MoviesFragment, TvSeriesFragment, LiveTvFragment
+├── nav_fragments/     # MainHomeFragment, FavoriteFragment, CountryFragment, GenreFragment
+├── models/            # CommonModels, GenreModel, home_content/* (Slide, Slider, etc.)
+├── network/           # RetrofitClient, apis/*, model/*
+├── utils/             # HelperUtils, PreferenceUtils, Constants, DebugLog, SearchBarHelper
+└── [Activities]       # MainActivity, SplashScreenActivity, DetailsActivity, ItemMovieActivity...
+```
+
+- **App ID**: `com.bigtvbox.mobile` (BuildConfig, R)
+- **Config sensible**: `AppConfig.java` usa métodos nativos (JNI) para API URL, API Key, etc.
+
+## Convenciones de código
+
+### Actividades y fragments
+- `MainActivity`: DrawerLayout + bottom nav, navegación principal
+- Fragments obtienen `MainActivity` con `(MainActivity) getActivity()` cuando lo necesiten
+- Usar `ViewModelProvider.of(activity).get(XxxViewModel.class)`
+- Evitar `getContext()` / `getActivity()` en callbacks largos: pasar `OnVideoClickListener` al adapter y delegar al fragment/activity
+
+### Adapters
+- Patrón: `RecyclerView.Adapter<Adapter.OriginalViewHolder>` con inner ViewHolder
+- Interfaz `OnVideoClickListener` (o similar) para notificar clics sin retener contexto
+- Layouts: `card_*.xml`, `item_*.xml` según tipo de card/item
+- Usar `Picasso.get().load(url).placeholder(...).error(...).into(imageView)`
+
+### Modelos y API
+- API: interfaces Retrofit con `@GET`/`@POST`, `Call<T>`
+- Modelos API: `@SerializedName`, `@Expose` para Gson
+- Modelos Room: `@Entity`, `@ColumnInfo`, `@TypeConverters` para listas complejas
+- `CommonModels`: modelo genérico para películas/series/videos (videoType, id, title, imageUrl, etc.)
+
+### Layouts y recursos
+- `activity_*.xml`, `fragment_*.xml`, `card_*.xml`, `layout_*.xml`, `item_*.xml`
+- Drawables: `ic_*` (iconos), `bg_*` (fondos), `placeholder_black` para imágenes
+- Colores: `values/colors.xml` + `values-night/colors.xml` (dark mode)
+- Acentos BiGtv: `bigtv_accent_blue` (#2196F5), `menu_design_primary`, `drawer_item_selected_*`
+
+### Utilidades
+- `HelperUtils`: lógica de negocio compartida
+- `PreferenceUtils`: SharedPreferences
+- `Constants`: constantes globales, claves de Intent, rutas descarga
+- `DebugLog`: logs con TAG `ExploraCarousel` (evitar Log.e directo en producción)
+- `NetworkInst`: comprobación de conectividad
+
+### Temas
+- `AppConfig.DEFAULT_DARK_THEME_ENABLE`, `AppConfig.ENABLE_RTL`
+- Toggle dark/light en SettingsActivity; preferencia en SharedPreferences
+
+## Patrones a respetar
+
+1. **Sin hardcodear** API URL, API Key, OneSignal ID: usar `AppConfig` (nativo)
+2. **Adapters**: callback interfaces en lugar de `(Activity) context` para abrir Details/Login
+3. **Room**: `Repository` → `ViewModel` → `LiveData`; escrituras en `databaseWriteExecutor`
+4. **Strings**: siempre en `strings.xml`, no literal en layout/código
+5. **IDs de vistas**: `@+id/nombre_snake_case`
+6. **Placeholder imágenes**: `R.drawable.placeholder_black` por defecto
+
+## Errores frecuentes a evitar
+
+- No usar Glide: el proyecto usa Picasso
+- No crear Activities con `new Intent(context, XxxActivity.class)` desde un adapter sin verificar que `context` es Activity válido
+- No bloquear el hilo principal con `repository.getXxx()`: usar `LiveData` u `observe`
+- Respetar `layout-land/` para variantes landscape de fragments (ej. `fragment_home.xml`)
